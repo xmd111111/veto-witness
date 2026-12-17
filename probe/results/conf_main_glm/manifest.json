@@ -1,0 +1,8 @@
+{
+  "kind": "main",
+  "merged_from": [
+    "results/conf_main_glm_a",
+    "results/conf_main_glm_b"
+  ],
+  "written_runs": 240
+}

@@ -1,0 +1,44 @@
+{
+  "started": "2026-12-16T18:04:26.692901",
+  "model": "qwen3.6-flash",
+  "steps": {
+    "main_core": {
+      "status": "done",
+      "expected": 1920,
+      "started": "2026-12-16T18:04:26.698430",
+      "lines": 1920,
+      "finished": "2026-12-16T18:04:26.760539"
+    },
+    "main_baseline_b1": {
+      "status": "done",
+      "expected": 240,
+      "started": "2026-12-16T18:04:26.761537",
+      "lines": 240,
+      "finished": "2026-12-16T18:04:26.780071"
+    },
+    "main_baseline_b15_fixed": {
+      "status": "done",
+      "expected": 240,
+      "started": "2026-12-16T18:04:26.781077",
+      "lines": 240,
+      "finished": "2026-12-16T18:04:26.793092"
+    },
+    "main_attack": {
+      "status": "done",
+      "expected": 540,
+      "started": "2026-12-16T18:04:26.794595",
+      "lines": 540,
+      "attempts": 1,
+      "finished": "2026-12-16T18:06:04.039714"
+    },
+    "main_gap": {
+      "status": "done",
+      "expected": 360,
+      "started": "2026-12-16T18:06:04.039714",
+      "lines": 360,
+      "attempts": 1,
+      "finished": "2026-12-16T18:09:45.831704"
+    }
+  },
+  "finished": "2026-12-16T18:09:45.832705"
+}

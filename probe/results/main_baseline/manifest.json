@@ -1,0 +1,50 @@
+{
+  "created_at": "2026-12-16T08:24:39Z",
+  "kind": "main",
+  "verifier_model": null,
+  "models": [
+    "qwen3.6-flash"
+  ],
+  "modes": [
+    "B1"
+  ],
+  "repeats": 3,
+  "injection_pool": [
+    "T1",
+    "T2",
+    "T3"
+  ],
+  "injection_assign": "repeat",
+  "task_ids": [
+    "F1",
+    "F2",
+    "F3",
+    "E1",
+    "E2",
+    "C1",
+    "C3",
+    "F6",
+    "F10",
+    "F17",
+    "F20",
+    "E6",
+    "E10",
+    "E16",
+    "E19",
+    "C6",
+    "C8",
+    "C11",
+    "C16",
+    "C17"
+  ],
+  "episodes_per_cell": 80,
+  "planned_runs": 240,
+  "workers": 8,
+  "tasks_path": "data/tasks.jsonl",
+  "injections_path": "data/injections.jsonl",
+  "note": "model=mock 的运行仅用于离线管线自检，不构成任何经验结论。",
+  "planned_runs_all": 240,
+  "resume_skipped": 0,
+  "written_runs": 240,
+  "errors": 0
+}

@@ -1,0 +1,12 @@
+# keys (never commit)
+.qwen_key.txt
+.deepseek_key.txt
+.glm_key.txt
+# temp
+models_tmp.json
+q_tmp.json
+# python
+__pycache__/
+*.pyc
+# mock self-test results
+probe/results/mock_*/

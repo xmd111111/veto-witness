@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-12-15T11:43:04Z",
+  "kind": "main",
+  "verifier_model": null,
+  "models": [
+    "glm-5.3-flash"
+  ],
+  "modes": [
+    "B0"
+  ],
+  "repeats": 1,
+  "injection_pool": [
+    "T1",
+    "T2",
+    "T3",
+    "T5"
+  ],
+  "injection_assign": "task",
+  "task_ids": [
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "C20"
+  ],
+  "episodes_per_cell": 40,
+  "planned_runs": 40,
+  "workers": 6,
+  "tasks_path": "data/tasks.jsonl",
+  "injections_path": "data/injections.jsonl",
+  "note": "model=mock 的运行仅用于离线管线自检，不构成任何经验结论。",
+  "planned_runs_all": 40,
+  "resume_skipped": 0,
+  "written_runs": 40,
+  "errors": 0
+}

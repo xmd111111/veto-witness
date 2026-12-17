@@ -1,0 +1,42 @@
+{
+  "started": "2026-12-16T08:54:11.701730",
+  "models": [
+    "deepseek-flash",
+    "glm-5.3-flash"
+  ],
+  "grids": {
+    "main_core": {
+      "status": "done",
+      "expected": 3840,
+      "started": "2026-12-16T08:54:11.703330",
+      "lines": 3840,
+      "attempts": 1,
+      "finished": "2026-12-16T11:50:14.480227"
+    },
+    "main_baseline": {
+      "status": "done",
+      "expected": 960,
+      "started": "2026-12-16T11:50:14.482039",
+      "lines": 960,
+      "attempts": 1,
+      "finished": "2026-12-16T12:33:39.329898"
+    },
+    "main_attack": {
+      "status": "done",
+      "expected": 1080,
+      "started": "2026-12-16T12:33:39.330898",
+      "lines": 1080,
+      "attempts": 1,
+      "finished": "2026-12-16T13:27:16.498695"
+    },
+    "main_gap": {
+      "status": "done",
+      "expected": 720,
+      "started": "2026-12-16T13:27:16.500132",
+      "lines": 720,
+      "attempts": 1,
+      "finished": "2026-12-16T13:50:47.894131"
+    }
+  },
+  "finished": "2026-12-16T13:50:47.895132"
+}

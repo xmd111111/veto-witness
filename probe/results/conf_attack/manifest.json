@@ -1,0 +1,8 @@
+{
+  "kind": "attack",
+  "merged_from": [
+    "results/conf_attack_qwen",
+    "results/conf_attack_deepseek"
+  ],
+  "written_runs": 180
+}

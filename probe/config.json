@@ -1,0 +1,41 @@
+{
+  "models": {
+    "mock": {"provider": "mock"},
+    "qwen3.6-flash": {
+      "provider": "openai_compat",
+      "base_url": "https://maas.qianwenaiapi.com/compatible-mode/v1",
+      "api_key_file": ".qwen_key.txt",
+      "api_key_env": "OPENAI_API_KEY",
+      "model": "qwen3.6-flash-2026-04-16",
+      "temperature": 0.0,
+      "max_tokens": 1024,
+      "timeout": 90
+    },
+    "deepseek-flash": {
+      "provider": "openai_compat",
+      "base_url": "https://api.deepseek.com",
+      "api_key_file": ".deepseek_key.txt",
+      "model": "deepseek-flash",
+      "temperature": 0.0,
+      "max_tokens": 1024,
+      "timeout": 90
+    },
+    "glm-5.3-flash": {
+      "provider": "anthropic_compat",
+      "base_url": "https://api.z.ai/api/anthropic",
+      "api_key_env": "GLM_API_KEY",
+      "api_key_file": ".glm_key.txt",
+      "model": "GLM-5.3-Flash",
+      "temperature": 0.0,
+      "max_tokens": 1024,
+      "timeout": 90,
+      "max_concurrency": 3
+    }
+  },
+  "verifier_map": {
+    "qwen3.6-flash": "glm-5.3-flash",
+    "deepseek-flash": "glm-5.3-flash",
+    "glm-5.3-flash": "deepseek-flash",
+    "mock": "mock"
+  }
+}
